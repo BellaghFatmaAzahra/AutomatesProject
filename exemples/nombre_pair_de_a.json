@@ -1,0 +1,10 @@
+{
+  "etats": ["pair", "impair"],
+  "alphabet": ["a", "b"],
+  "transitions": [
+    ["pair", "a", ["impair"]], ["pair", "b", ["pair"]],
+    ["impair", "a", ["pair"]], ["impair", "b", ["impair"]]
+  ],
+  "initial": "pair",
+  "finals": ["pair"]
+}

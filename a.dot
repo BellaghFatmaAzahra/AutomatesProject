@@ -1,0 +1,12 @@
+digraph automate {
+  rankdir=LR;
+  __debut [shape=point];
+  "p0" [shape=circle];
+  "p1" [shape=circle];
+  "p2" [shape=doublecircle];
+  __debut -> "p0";
+  "p0" -> "p0" [label="a,b"];
+  "p0" -> "p1" [label="a"];
+  "p1" -> "p2" [label="b"];
+  "p2" -> "p2" [label="a,b"];
+}

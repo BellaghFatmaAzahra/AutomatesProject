@@ -1,0 +1,11 @@
+{
+  "etats": ["s", "x", "y", "f"],
+  "alphabet": ["a", "b"],
+  "transitions": [
+    ["s", "", ["x", "y"]],
+    ["x", "a", ["f"]],
+    ["y", "b", ["f"]]
+  ],
+  "initial": "s",
+  "finals": ["f"]
+}
